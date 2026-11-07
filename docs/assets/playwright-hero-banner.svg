@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="768" viewBox="0 0 2048 768" role="img" aria-labelledby="title desc">
+  <title id="title">Playwright — performance-aware screenwriting</title>
+  <desc id="desc">An off-white writer's notebook cover with a bold black Playwright wordmark, quiet registration marks, and overlapping screenplay pages with subtle performance annotations.</desc>
+  <defs>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch" seed="23"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".055"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".35" fill="#77746e" opacity=".28"/></pattern>
+  </defs>
+  <rect width="2048" height="768" fill="#f5f3ef"/>
+  <rect width="2048" height="768" fill="#f5f3ef" filter="url(#paper)"/>
+  <g fill="none" stroke="#57544f" stroke-width="1">
+    <path d="M49 38H995M1052 38H1997M49 730H995M1052 730H1997" stroke-dasharray="1 4" opacity=".27"/>
+    <path d="M38 16v20M16 39h19M2010 16v20M2013 39h19M38 752v-20M16 729h19M2010 752v-20M2013 729h19" opacity=".74"/>
+    <path d="M78 110v566h55M78 110h55" stroke-dasharray="1 4" opacity=".28"/>
+    <path d="M1024 17v37M1005 35h38M25 384h38M44 365v38M1986 384h37M2005 365v38M1024 714v37M1005 733h38" opacity=".58"/>
+    <circle cx="1024" cy="35" r="7" opacity=".58"/><circle cx="44" cy="384" r="7" opacity=".58"/><circle cx="2005" cy="384" r="7" opacity=".58"/><circle cx="1024" cy="733" r="7" opacity=".58"/>
+  </g>
+  <g fill="none" stroke="#68645e" stroke-width="1">
+    <path d="M1294 91h586v552h-586zM1280 91h614M1294 77v580M1880 77v580" opacity=".17"/>
+    <path d="M1376 116h586v552h-586z" opacity=".5"/>
+    <path d="M1362 116h614M1376 102v580M1962 102v580M1362 668h614" opacity=".24"/>
+    <path d="M1405 148h74M1405 151h74M1860 148h74M1405 636h74M1860 636h74" opacity=".35"/>
+    <path d="M1424 205h355M1424 218h421M1424 231h249" opacity=".28"/>
+    <path d="M1588 280h113M1510 305h322M1510 318h290M1510 331h210" opacity=".38"/>
+    <path d="M1424 393h414M1424 406h343M1424 419h382" opacity=".28"/>
+    <path d="M1588 468h113M1510 493h335M1510 506h271" opacity=".38"/>
+    <path d="M1424 568h409M1424 581h271" opacity=".25"/>
+    <path d="M1464 297c-14 10-18 25-12 41M1466 311c-13 11-18 26-12 40M1468 326c-13 10-18 26-12 40" stroke-linecap="round" opacity=".47"/>
+    <path d="M1824 302c22-9 38 4 35 21-2 12-12 19-23 16M1828 340l9-1-4-8" stroke-linecap="round" opacity=".44"/>
+    <path d="M1733 506c28 4 57 4 85-1M1430 415c-15 5-23 15-21 27M1430 416l-7 1 4 7" stroke-linecap="round" opacity=".42"/>
+    <path d="M1223 275v249M1216 290h14M1216 398h14M1216 508h14" stroke-dasharray="4 5" opacity=".25"/>
+    <path d="M1115 577h178M1115 601h138M1115 625h178M1115 649h89" opacity=".3"/>
+  </g>
+  <rect x="1907" y="174" width="27" height="426" fill="url(#dots)" opacity=".48"/>
+  <g fill="#625e58" font-family="Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.6" opacity=".58">
+    <text x="1424" y="179">01 / INT.</text><text x="1870" y="179">P. 01</text>
+    <text x="1424" y="615">ACTION / DIALOGUE</text>
+  </g>
+  <g fill="#111111">
+    <text x="142" y="342" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" letter-spacing="8">PLAYWRIGHT</text>
+    <text x="150" y="410" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600" letter-spacing="4.5">PERFORMANCE-AWARE SCREENWRITING</text>
+    <text x="151" y="456" font-family="Menlo, Monaco, Consolas, monospace" font-size="18" letter-spacing="2.5">STORY / DIALOGUE / PERFORMANCE</text>
+  </g>
+  <g fill="none" stroke="#252525" stroke-width="1.5" opacity=".72"><path d="M112 252h26M125 239v26M112 516h26M125 503v26"/></g>
+  <text x="145" y="520" fill="#4a4a4a" font-family="Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="1.5" opacity=".74">WRITER'S NOTEBOOK / 01</text>
+</svg>

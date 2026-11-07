@@ -1,0 +1,3 @@
+interface:
+  display_name: "Playwright"
+  short_description: "为 AI 短片共同编剧，交付含自然台词、具体表演与动作关系的 TXT 剧本"
