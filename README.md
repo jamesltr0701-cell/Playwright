@@ -4,7 +4,7 @@
 
 > A screenwriting Skill for AI filmmaking, with natural dialogue and performance you can actually see and hear.
 
-`v0.1.3` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
+`v0.1.5` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
 
 Playwright turns a conversation about a story into a screenplay: scenes, dialogue, character behavior, and essential sound. It writes the small things that carry a relationship—a glance caught by someone else, an answer delivered while looking elsewhere, or a sentence that changes after it lands.
 
@@ -16,7 +16,15 @@ A character can rub their chin, tighten their mouth, and look around within one 
 
 Playwright distinguishes what matters from when it happens. It preserves overlap, ongoing posture, meaningful cause and effect, and the relationship between a gesture and a line. Essential details can stay precise while incidental movement remains open.
 
-Dialogue gets the same attention. A pause might be recall, anger, a repair, or waiting for an answer; punctuation alone does not decide. Fillers, repetition, unfinished sentences, and silence follow the character's situation rather than a fixed recipe for sounding casual.
+From the first draft, Playwright develops physical behavior alongside dialogue. An activity can continue across several lines, and a change in grip, breath, or the listener's reaction can shape the speaker's next words.
+
+Dialogue gets the same attention. A pause might come from remembering something, losing a word in anger, correcting a misunderstanding, or waiting for an answer. Playwright writes the actual fillers, repetitions, and unfinished phrases that fit the speaker and situation.
+
+## Story and stakes
+
+When developing or reviewing a full script, Playwright checks what the characters want, what stands in their way, and how each attempt changes what they can do next. Stakes can come from a promise, a relationship, or an opportunity. The level of pressure follows the story.
+
+Actions, choices, lines, and their consequences give the audience something to see or hear as a relationship changes. A character's quick promise, for example, can make their later admission that they need help harder to say.
 
 ## What it helps write
 
@@ -63,7 +71,7 @@ Playwright can be used on its own. It does not automatically launch Framewright,
 
 The installable package contains four files: the entrypoint, UI metadata, and two focused references. Public examples are synthetic. Private production scripts and development conversations are excluded.
 
-v0.1.3 has passed Skill format checks, local installation comparisons, and two synthetic drafting/review trials. These checks do not establish generated-video quality or measured running time. File hashes are recorded in [`release-manifest.json`](release-manifest.json); [`v0.1.3`](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v0.1.3) preserves this release.
+v0.1.5 passed the Skill format checks and matches the local installation. Development included three synthetic drafting and review examples that were self-reviewed. See the file hashes in [`release-manifest.json`](release-manifest.json) and the changes in the [v0.1.5 release notes](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v0.1.5).
 
 For the maintainer, the development Source remains in the Skill Playground project. This repository is its published release mirror; future releases are generated from a validated Source version.
 

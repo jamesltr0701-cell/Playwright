@@ -1,34 +1,36 @@
 {
   "name": "Playwright",
-  "version": "0.1.3",
-  "date": "2026-11-07",
+  "version": "0.1.5",
+  "date": "2026-11-11",
   "installable_path": "skill/playwright",
-  "canonical_source_tag": "playwright-v0.1.3",
-  "public_release_tag": "v0.1.3",
+  "canonical_source_tag": "playwright-v0.1.5",
+  "public_release_tag": "v0.1.5",
   "files_sha256": {
     "LICENSE": "9cc63bacd6ffd078b9ba8f546bb396f840de2ec60abbc72794191b72fbebc65c",
     "NOTICE": "fb7cbeb54bb9baa6b47c0c87c1acabf389fd8bb11435f1df8ecf82ef62bb2949",
-    "README.md": "9c312b0e84e66f75d2ef06bb2145056a6fd7cac25c816b40108983c8889cc357",
-    "README.zh-CN.md": "9bcfb263a0b6372f4acb3800584b310cdf2174f43c7991ac57b18dfe0d7f9eea",
+    "README.md": "4ff2bb18eb1b3cde8fecf6f77a4ce8579c4486acce5380d861f127c73f1aa9c4",
+    "README.zh-CN.md": "1a875bbe75cc845975650d26355d8cf24eee30f83bd4afbc2beea5fd903ef0b7",
     "docs/assets/playwright-hero-banner.png": "3e1c1a681d28454ddfe276f5f0a9269457d997ad1129124a367a7d8760863e43",
     "docs/assets/playwright-hero-banner.svg": "a88ad56b4b51ba2a0304b599f37ab373532061b0af5c31d2e0945e9a9a2732db",
-    "skill/playwright/SKILL.md": "8c88432041a84fc7fc5c914714c04dbabfbe180890d96da77ddaf1a6730d8442",
+    "skill/playwright/SKILL.md": "c69ee1de7908350d48e400c4cb5a76db18ed8d3aaaf7d0d3396b55c29831be43",
     "skill/playwright/agents/openai.yaml": "bb2e8e4547150fb330be585a32755e10303cc62e49614ab22d99961f13780327",
-    "skill/playwright/references/dialogue-in-interaction.md": "56470df188f9a7b525f57a2348523a004557ca6ed5bf60579a0fa488f05704f9",
-    "skill/playwright/references/performance-examples.md": "d197ea8fa4181691af5bf34d00b7c35daa200771da7460234bbb3dfbd2a7f7b4"
+    "skill/playwright/references/dialogue-in-interaction.md": "99564bf975f97af53a6f7ff77e428c03350ee902c04eb6983458dabbe2633bdc",
+    "skill/playwright/references/performance-examples.md": "2db0b6337fed7d683812f90b4f989a4c87ea1104d1f8fe7456486b9a2b662952"
   },
   "skill_files_sha256": {
-    "SKILL.md": "8c88432041a84fc7fc5c914714c04dbabfbe180890d96da77ddaf1a6730d8442",
-    "references/dialogue-in-interaction.md": "56470df188f9a7b525f57a2348523a004557ca6ed5bf60579a0fa488f05704f9",
-    "references/performance-examples.md": "d197ea8fa4181691af5bf34d00b7c35daa200771da7460234bbb3dfbd2a7f7b4",
-    "agents/openai.yaml": "bb2e8e4547150fb330be585a32755e10303cc62e49614ab22d99961f13780327"
+    "SKILL.md": "c69ee1de7908350d48e400c4cb5a76db18ed8d3aaaf7d0d3396b55c29831be43",
+    "agents/openai.yaml": "bb2e8e4547150fb330be585a32755e10303cc62e49614ab22d99961f13780327",
+    "references/performance-examples.md": "2db0b6337fed7d683812f90b4f989a4c87ea1104d1f8fe7456486b9a2b662952",
+    "references/dialogue-in-interaction.md": "99564bf975f97af53a6f7ff77e428c03350ee902c04eb6983458dabbe2633bdc"
   },
   "validation": {
     "skill_structure": "passed",
     "source_installed_and_packaged_bytes": "identical",
-    "synthetic_trials": 2,
+    "synthetic_trials": 3,
+    "synthetic_trials_self_reviewed": true,
+    "independent_behavior_evaluation": false,
     "measured_running_time": false,
     "generated_video_quality_tested": false
   },
-  "canonical_source_commit": "1d94405905245bd57552fad0bd4adbe7a1e350e5"
+  "canonical_source_commit": "0aad6604c1673f0da96d897fab198f329cfc35a6"
 }
