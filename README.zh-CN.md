@@ -4,7 +4,7 @@
 
 > 为 AI 短片共同编剧，把自然台词和具体表演写进剧本。
 
-`v1.0.0` · Codex Skill · Source available · [English](README.md)
+`v1.1.0` · Codex Skill · Source available · [English](README.md)
 
 Playwright 可以从一个念头开始发展故事，比较不同改法、审阅整稿，写常规剧本或面向 AI 制作的详细稿。它关注被对方捕捉到的一瞥、嘴上回应时仍忙着手里的事，以及听者的反应怎样改变说话人的后半句。
 
@@ -71,13 +71,17 @@ $playwright
 
 Playwright 提供写作与表演蓝图。Framewright 将已确认的创作决定带入镜头规划和模型提示词。交接保留实际台词、持续状态、动作交叠或先后、重要反应，以及仍待决定的内容。
 
+广播声提前一镜响起，人物还没听见，观众却可能已经知道了结果。交接时，Playwright 会分别核对人物和观众何时知情。局部改稿时，只标出后面哪些反应需要重看、哪些可以照旧。
+
 Playwright 也可独立使用，不会自动启动 Framewright、生成媒体或修改剪辑项目。
 
 ## 版本与验证
 
 安装包共八个文件，包括入口、界面信息和六份写作参考。公开示例为另写的场景。开发期间做了两稿匿名对照、另一部喜剧的改写试验和一次修订后复测。试验针对剧本文本，片长为估算。
 
-本仓库从已验证的源码标签生成。详见[文件校验值](release-manifest.json)和 [v1.0.0 发布说明](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v1.0.0)。
+v1.1.0 用模拟场景检查了信息揭示时机、局部改稿和所选编剧偏好的使用范围。测试只评估文字交接，未测成片质量或制作耗时。
+
+本仓库从已验证的源码标签生成。详见[文件校验值](release-manifest.json)和 [v1.1.0 发布说明](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v1.1.0)。
 
 ## 授权与署名
 

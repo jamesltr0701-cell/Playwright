@@ -4,7 +4,7 @@
 
 > A screenwriting Skill for AI filmmaking, with natural dialogue and performance you can actually see and hear.
 
-`v1.0.0` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
+`v1.1.0` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
 
 Playwright helps develop a premise, compare rewrites, review a draft, and write a conventional screenplay or a detailed script for AI filmmaking. It writes the small things that carry a relationship—a glance caught by someone else, an answer delivered while looking elsewhere, or a sentence that changes after it lands.
 
@@ -73,13 +73,17 @@ This is the filmmaking Skill named Playwright, unrelated to the browser-testing 
 
 Playwright develops the writing and performance blueprint. Framewright takes approved creative decisions into shot planning and model-facing prompts. The handoff describes dialogue, ongoing actions, essential reactions, timing, and open decisions in plain language.
 
+A sound can give away a scene before the picture does. If an announcement starts over the previous shot, Playwright checks whether viewers learn the news too early, even when the character cannot hear it. For a local rewrite, it flags which later reactions need another look and which can stay.
+
 Playwright can be used on its own. It does not automatically launch Framewright, generate media, or edit a video project.
 
 ## Release and validation
 
 The eight-file Skill includes an entrypoint, UI metadata, and six writing references with original examples. Development included an anonymous comparison of two drafts, a separate comedy exercise, and a follow-up writing trial. These exercises evaluated scripts on the page. Running times are estimates.
 
-The public package comes from the validated source tag. See the [file checksums](release-manifest.json) and [v1.0.0 release notes](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v1.0.0).
+For v1.1.0, written exercises tested reveal timing, small revisions and the use of a selected writing profile. These tests did not measure video quality or production time.
+
+The public package comes from the validated source tag. See the [file checksums](release-manifest.json) and [v1.1.0 release notes](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v1.1.0).
 
 ## License and attribution
 
