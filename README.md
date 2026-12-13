@@ -4,9 +4,9 @@
 
 > A screenwriting Skill for AI filmmaking, with natural dialogue and performance you can actually see and hear.
 
-`v0.1.5` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
+`v1.0.0` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
 
-Playwright turns a conversation about a story into a screenplay: scenes, dialogue, character behavior, and essential sound. It writes the small things that carry a relationship—a glance caught by someone else, an answer delivered while looking elsewhere, or a sentence that changes after it lands.
+Playwright helps develop a premise, compare rewrites, review a draft, and write a conventional screenplay or a detailed script for AI filmmaking. It writes the small things that carry a relationship—a glance caught by someone else, an answer delivered while looking elsewhere, or a sentence that changes after it lands.
 
 The default deliverable is an actual UTF-8 TXT file. The screenplay can guide a director, a performer, a video model, or a later [Framewright](https://github.com/jamesltr0701-cell/Framewright) compilation.
 
@@ -26,6 +26,12 @@ When developing or reviewing a full script, Playwright checks what the character
 
 Actions, choices, lines, and their consequences give the audience something to see or hear as a relationship changes. A character's quick promise, for example, can make their later admission that they need help harder to say.
 
+## Reading the whole screenplay
+
+A father rings his bicycle bell twice before turning a corner. His daughter rings twice behind him. One day her bell breaks. Later, we hear her test it at the repair stand. That single sound changes how we read the next corner. She can answer him now. Instead, she rides past and gives the signal herself.
+
+Playwright traces recurring actions and sounds across scenes. It checks what the audience has learned to expect, what a missing cue means, and which beat a shorter cut still needs. When the production calls for it, a brief sound note distinguishes what viewers hear from what to capture or add in post.
+
 ## What it helps write
 
 - New scenes, expansions, rewrites, and reviews of existing screenplays.
@@ -38,7 +44,7 @@ It works as a co-writer. Established motivations, major plot points, and endings
 
 ## Install and use
 
-In Codex, ask the built-in installer:
+Use the built-in installer in Codex with this request.
 
 ```text
 $skill-installer install the skill from https://github.com/jamesltr0701-cell/Playwright/tree/main/skill/playwright
@@ -46,37 +52,37 @@ $skill-installer install the skill from https://github.com/jamesltr0701-cell/Pla
 
 Or copy the [`skill/playwright/`](skill/playwright/) folder into your project's `.agents/skills/playwright/`. See the [official skills documentation](https://developers.openai.com/codex/skills/) for local discovery and installation.
 
-Then invoke it with `$playwright` and describe the task. For example:
+Try a scene with `$playwright`.
 
 ```text
 $playwright
 Write a scene in which two colleagues celebrate a breakthrough.
 One becomes uneasy when the other suggests keeping it secret.
 Keep the dialogue conversational. Let expressions, gaze, and gestures
-overlap naturally; make the important word-action relationships clear.
+overlap naturally. Make the important word-action relationships clear.
 Deliver the screenplay as a TXT file.
 ```
 
-For a review, provide the current draft and say what is locked. The instructions are written in Chinese; the screenplay follows your project's language.
+For a review, provide the current draft and say what is locked. The instructions are in Chinese. The screenplay follows your project's language.
+
+An optional local writing profile can inform creative choices. Playwright looks for it at `$CODEX_HOME/playwright/taste.md`, defaulting to `~/.codex/playwright/taste.md`. It uses your current brief and locked decisions first. The profile lives outside the Skill package.
 
 This is the filmmaking Skill named Playwright, unrelated to the browser-testing framework of the same name.
 
 ## Working with Framewright
 
-Playwright develops the writing and performance blueprint. Framewright takes approved creative decisions into shot planning and model-facing prompts. Their handoff uses readable language: actual dialogue, continuing states, overlapping or ordered action, essential reactions, and what remains undecided.
+Playwright develops the writing and performance blueprint. Framewright takes approved creative decisions into shot planning and model-facing prompts. The handoff describes dialogue, ongoing actions, essential reactions, timing, and open decisions in plain language.
 
 Playwright can be used on its own. It does not automatically launch Framewright, generate media, or edit a video project.
 
 ## Release and validation
 
-The installable package contains four files: the entrypoint, UI metadata, and two focused references. Public examples are synthetic. Private production scripts and development conversations are excluded.
+The eight-file Skill includes an entrypoint, UI metadata, and six writing references with original examples. Development included an anonymous comparison of two drafts, a separate comedy exercise, and a follow-up writing trial. These exercises evaluated scripts on the page. Running times are estimates.
 
-v0.1.5 passed the Skill format checks and matches the local installation. Development included three synthetic drafting and review examples that were self-reviewed. See the file hashes in [`release-manifest.json`](release-manifest.json) and the changes in the [v0.1.5 release notes](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v0.1.5).
-
-For the maintainer, the development Source remains in the Skill Playground project. This repository is its published release mirror; future releases are generated from a validated Source version.
+The public package comes from the validated source tag. See the [file checksums](release-manifest.json) and [v1.0.0 release notes](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v1.0.0).
 
 ## License and attribution
 
-Original Playwright material is available under the [Apache License 2.0 with the Commons Clause License Condition v1.0](LICENSE), following Framewright's licensing scheme. This is **source available**. Keep the project attribution and applicable terms when redistributing the Skill; see [NOTICE](NOTICE).
+Original Playwright material is available under the [Apache License 2.0 with the Commons Clause License Condition v1.0](LICENSE), following Framewright's licensing scheme. This is **source available**. Keep the project attribution and applicable terms when redistributing the Skill. See [NOTICE](NOTICE).
 
 Using Playwright to create a screenplay or film does not require Tairan Li to be credited in that work.
