@@ -4,7 +4,7 @@
 
 > A screenwriting Skill for AI filmmaking, with natural dialogue and performance you can actually see and hear.
 
-`v1.1.0` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
+`v1.1.1` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
 
 Playwright helps develop a premise, compare rewrites, review a draft, and write a conventional screenplay or a detailed script for AI filmmaking. It writes the small things that carry a relationship—a glance caught by someone else, an answer delivered while looking elsewhere, or a sentence that changes after it lands.
 
@@ -75,15 +75,17 @@ Playwright develops the writing and performance blueprint. Framewright takes app
 
 A sound can give away a scene before the picture does. If an announcement starts over the previous shot, Playwright checks whether viewers learn the news too early, even when the character cannot hear it. For a local rewrite, it flags which later reactions need another look and which can stay.
 
+The father waves instead of ringing his bell. Does the director still want us to hear his daughter’s bell before we see her? Playwright checks the original direction and carries forward any editing choices that still fit. If the director now wants to hide her arrival, it checks which sounds might give her away.
+
 Playwright can be used on its own. It does not automatically launch Framewright, generate media, or edit a video project.
 
 ## Release and validation
 
 The eight-file Skill includes an entrypoint, UI metadata, and six writing references with original examples. Development included an anonymous comparison of two drafts, a separate comedy exercise, and a follow-up writing trial. These exercises evaluated scripts on the page. Running times are estimates.
 
-For v1.1.0, written exercises tested reveal timing, small revisions and the use of a selected writing profile. These tests did not measure video quality or production time.
+Five written tests for v1.1.1 covered a change in staging, ambiguous feedback, a cancelled edit, a delayed reveal and a one-word revision. They evaluated the writing and handoff only. Video quality and production time remain unmeasured.
 
-The public package comes from the validated source tag. See the [file checksums](release-manifest.json) and [v1.1.0 release notes](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v1.1.0).
+The public package comes from the validated source tag. See the [file checksums](release-manifest.json) and [v1.1.1 release notes](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v1.1.1).
 
 ## License and attribution
 
