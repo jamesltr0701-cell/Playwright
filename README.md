@@ -4,7 +4,7 @@
 
 > A screenwriting Skill for AI filmmaking, with natural dialogue and performance you can actually see and hear.
 
-`v1.1.1` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
+`v1.2.0` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
 
 Playwright helps develop a premise, compare rewrites, review a draft, and write a conventional screenplay or a detailed script for AI filmmaking. It writes the small things that carry a relationship—a glance caught by someone else, an answer delivered while looking elsewhere, or a sentence that changes after it lands.
 
@@ -69,6 +69,12 @@ An optional local writing profile can inform creative choices. Playwright looks 
 
 This is the filmmaking Skill named Playwright, unrelated to the browser-testing framework of the same name.
 
+## Revising after a location scout
+
+A father notices his daughter and clears the coat from the next seat. In the new location they can see each other as soon as she walks in. If he waits that long to offer her the seat, will viewers think he’s angry?
+
+Playwright can try staging that preserves the original intention and explore what the new blocking might add. A suggestion can become a sample passage. Approved script changes go into a new version. After several rounds, you get a continuous screenplay with open alternatives kept outside the story.
+
 ## Working with Framewright
 
 Playwright develops the writing and performance blueprint. Framewright takes approved creative decisions into shot planning and model-facing prompts. The handoff describes dialogue, ongoing actions, essential reactions, timing, and open decisions in plain language.
@@ -83,9 +89,9 @@ Playwright can be used on its own. It does not automatically launch Framewright,
 
 The eight-file Skill includes an entrypoint, UI metadata, and six writing references with original examples. Development included an anonymous comparison of two drafts, a separate comedy exercise, and a follow-up writing trial. These exercises evaluated scripts on the page. Running times are estimates.
 
-Five written tests for v1.1.1 covered a change in staging, ambiguous feedback, a cancelled edit, a delayed reveal and a one-word revision. They evaluated the writing and handoff only. Video quality and production time remain unmeasured.
+Written trials for v1.2.0 covered changes in blocking, the scope of approval, visual and sound cues, and delivery of a complete revised draft. These trials did not measure video quality or production time.
 
-The public package comes from the validated source tag. See the [file checksums](release-manifest.json) and [v1.1.1 release notes](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v1.1.1).
+The public package comes from the validated source tag. See the [file checksums](release-manifest.json) and [v1.2.0 release notes](https://github.com/jamesltr0701-cell/Playwright/releases/tag/v1.2.0).
 
 ## License and attribution
 
