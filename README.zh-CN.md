@@ -1,10 +1,18 @@
 # Playwright
 
-<p align="center"><img src="docs/assets/playwright-hero-banner.png" alt="Playwright — 注重表演的剧本写作" width="100%"></p>
+<p align="center"><img src="docs/assets/playwright-hero-banner.png" alt="Playwright — 编剧" width="100%"></p>
+
+[Wright Family](https://github.com/jamesltr0701-cell/Wright-Family/blob/main/README.zh-CN.md)　·　[English](README.md)
 
 > 为 AI 短片共同编剧，把自然台词和具体表演写进剧本。
 
-`v1.2.0` · Codex Skill · Source available · [English](README.md)
+## 试一场戏
+
+```text
+$playwright 写一场退房戏。前台看清号码，手上还在叠毛巾。让旅客察觉，别用对白解释。
+```
+
+`v1.2.0` · Codex Skill · Source available
 
 Playwright 可以从一个念头开始发展故事，比较不同改法、审阅整稿，写常规剧本或面向 AI 制作的详细稿。它关注被对方捕捉到的一瞥、嘴上回应时仍忙着手里的事，以及听者的反应怎样改变说话人的后半句。
 

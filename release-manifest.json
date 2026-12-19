@@ -3,16 +3,15 @@
   "version": "1.2.0",
   "date": "2026-12-19",
   "installable_path": "skill/playwright",
-  "canonical_source_tag": "studio-v1.2.0",
-  "public_release_tag": "v1.2.0",
-  "canonical_source_commit": "2804643168443cd1295baccab43b8c2476ada5fb",
+  "canonical_source_tag": "studio-v1.2.0-family.1",
+  "canonical_source_commit": "48500ccfe8daf7d7c6ee311701674f77ec209dee",
   "files_sha256": {
     "LICENSE": "9cc63bacd6ffd078b9ba8f546bb396f840de2ec60abbc72794191b72fbebc65c",
     "NOTICE": "fb7cbeb54bb9baa6b47c0c87c1acabf389fd8bb11435f1df8ecf82ef62bb2949",
-    "README.md": "8d96a5bf0af384c960ad831da94bb17c1805205b875790bb4aee7c898da6024c",
-    "README.zh-CN.md": "03f782fdd2204ec3a94ecd9be527a65e4d4d3eeef9c2a41a42a8ae1149098602",
-    "docs/assets/playwright-hero-banner.png": "3e1c1a681d28454ddfe276f5f0a9269457d997ad1129124a367a7d8760863e43",
-    "docs/assets/playwright-hero-banner.svg": "a88ad56b4b51ba2a0304b599f37ab373532061b0af5c31d2e0945e9a9a2732db",
+    "README.md": "b79e57106bd8764838ff40c73bf1f2060421f5e3d74da84f4adcbcbaf2cbe7ae",
+    "README.zh-CN.md": "0dc03b12d7873adabbad74c8cf55d708b538ad7108d9df017b468a90f50d232a",
+    "docs/assets/playwright-hero-banner.png": "d547193cd724d49cac888f6415f7cc5aec608bf056e2587860b7ca48bbe9a11e",
+    "docs/assets/playwright-hero-banner.svg": "b4a3e51dea24a9832e7efe996ffd4b689d46051132c71b1c7d034a6a985650fb",
     "skill/playwright/SKILL.md": "1d8de3b3cada5f896b3f08d5acf0613ddad17ace0b57cb459ec1cc5c0ff4d5fa",
     "skill/playwright/agents/openai.yaml": "3fe0e2153a771a2114b43091d2e44055e4ab37fcb9a159875b1dc915f6b6abfb",
     "skill/playwright/references/dialogue-in-interaction.md": "99564bf975f97af53a6f7ff77e428c03350ee902c04eb6983458dabbe2633bdc",
@@ -39,5 +38,6 @@
     "scope": "Written trials covering revision authority, blocking, visibility, prop and sound continuity, and draft assembly",
     "measured_running_time": false,
     "generated_video_quality_tested": false
-  }
+  },
+  "runtime_release_tag": "v1.2.0"
 }

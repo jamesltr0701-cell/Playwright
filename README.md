@@ -1,10 +1,18 @@
 # Playwright
 
-<p align="center"><img src="docs/assets/playwright-hero-banner.png" alt="Playwright — performance-aware screenwriting" width="100%"></p>
+<p align="center"><img src="docs/assets/playwright-hero-banner.png" alt="Playwright — Screenwriting" width="100%"></p>
+
+[Wright Family](https://github.com/jamesltr0701-cell/Wright-Family)　·　[简体中文](README.zh-CN.md)
 
 > A screenwriting Skill for AI filmmaking, with natural dialogue and performance you can actually see and hear.
 
-`v1.2.0` · Codex Skill · Source available · [简体中文](README.zh-CN.md)
+## Try a scene
+
+```text
+$playwright Write the check-out scene. The clerk recognizes the number and carries on folding a towel. Let the guest notice. No explanatory dialogue.
+```
+
+`v1.2.0` · Codex Skill · Source available
 
 Playwright helps develop a premise, compare rewrites, review a draft, and write a conventional screenplay or a detailed script for AI filmmaking. It writes the small things that carry a relationship—a glance caught by someone else, an answer delivered while looking elsewhere, or a sentence that changes after it lands.
 
